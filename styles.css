@@ -1,0 +1,449 @@
+/* Paleta: 60% blanco (#FFFFFF), 30% celeste (#E0F2FE / #BAE6FD), 10% azul (#1D4ED8 / #2563EB) */
+:root {
+  --bg-dominant: #FFFFFF;      /* 60% fondo principal */
+  --bg-celeste: #E0F2FE;       /* 30% tarjetas e información general */
+  --bg-celeste-deep: #BAE6FD;  /* borde y acento suave celeste */
+  --accent-blue: #1D4ED8;      /* 10% botones e información importante */
+  --accent-blue-hover: #1E40AF;
+  --text-dark: #111111;
+  --text-muted: #374151;
+  --border-color: #93C5FD;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--bg-dominant);
+  color: var(--text-dark);
+  line-height: 1.5;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+ul {
+  list-style: none;
+}
+
+.container {
+  width: 90%;
+  max-width: 1140px;
+  margin: 0 auto;
+}
+
+/* Botones consistentes (10% azul de alto contraste) */
+.btn {
+  display: inline-block;
+  padding: 12px 22px;
+  border-radius: 6px;
+  font-size: 15px;
+  font-weight: bold;
+  text-align: center;
+  cursor: pointer;
+  border: 2px solid var(--accent-blue);
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.btn-primary {
+  background-color: var(--accent-blue);
+  color: #FFFFFF;
+}
+
+.btn-primary:hover {
+  background-color: var(--accent-blue-hover);
+  border-color: var(--accent-blue-hover);
+}
+
+.btn-outline {
+  background-color: var(--bg-celeste);
+  color: var(--accent-blue);
+}
+
+.btn-outline:hover {
+  background-color: var(--accent-blue);
+  color: #FFFFFF;
+}
+
+/* 1. Header */
+.site-header {
+  background-color: var(--bg-dominant);
+  border-bottom: 2px solid var(--bg-celeste-deep);
+  padding: 16px 0;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.logo {
+  font-size: 20px;
+  font-weight: bold;
+  color: var(--accent-blue);
+  letter-spacing: 0.5px;
+}
+
+.main-nav {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.main-nav a {
+  font-size: 15px;
+  font-weight: bold;
+  color: var(--text-dark);
+  padding: 6px 4px;
+}
+
+.main-nav a:hover {
+  color: var(--accent-blue);
+  text-decoration: underline;
+}
+
+/* 2. Hero */
+.hero {
+  background-color: var(--bg-dominant);
+  padding: 56px 0;
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 32px;
+  align-items: center;
+}
+
+.hero h1 {
+  font-size: 40px;
+  line-height: 1.15;
+  margin-bottom: 16px;
+  color: var(--text-dark);
+}
+
+.hero-subtitle {
+  font-size: 18px;
+  color: var(--text-muted);
+  margin-bottom: 24px;
+  max-width: 560px;
+}
+
+.hero-actions {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+/* Tarjeta resumen en celeste (30%) */
+.hero-card {
+  background-color: var(--bg-celeste);
+  border: 1px solid var(--border-color);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.hero-card img {
+  width: 100%;
+  height: 210px;
+  object-fit: cover;
+  background-color: var(--bg-celeste-deep);
+}
+
+.hero-card-body {
+  padding: 18px;
+}
+
+.hero-card-body h2 {
+  font-size: 18px;
+  margin-bottom: 6px;
+}
+
+.hero-card-body p {
+  font-size: 14px;
+  color: var(--text-muted);
+  margin-bottom: 12px;
+}
+
+.badge {
+  display: inline-block;
+  background-color: var(--accent-blue);
+  color: #FFFFFF;
+  font-size: 13px;
+  font-weight: bold;
+  padding: 5px 10px;
+  border-radius: 4px;
+}
+
+/* Secciones generales sobre fondo blanco (60%) */
+.section {
+  background-color: var(--bg-dominant);
+  padding: 60px 0;
+}
+
+.section-title {
+  font-size: 30px;
+  margin-bottom: 10px;
+  color: var(--text-dark);
+}
+
+.section-subtitle {
+  font-size: 16px;
+  color: var(--text-muted);
+  margin-bottom: 32px;
+}
+
+/* 3. Tarjetas de servicios (HU01) */
+.cards-grid-4 {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.card {
+  background-color: var(--bg-celeste);
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  padding: 22px;
+}
+
+.card-icon {
+  display: inline-block;
+  font-size: 28px;
+  margin-bottom: 12px;
+}
+
+.card h3 {
+  font-size: 18px;
+  margin-bottom: 8px;
+  color: var(--text-dark);
+}
+
+.card p {
+  font-size: 14px;
+  color: var(--text-muted);
+}
+
+/* 4. Rutas y beneficios (HU02) */
+.two-col-feature {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 32px;
+  align-items: center;
+  margin-top: 24px;
+}
+
+.feature-media img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 8px;
+  border: 1px solid var(--border-color);
+  background-color: var(--bg-celeste);
+}
+
+.feature-info {
+  background-color: var(--bg-celeste);
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  padding: 26px;
+}
+
+.feature-info h3 {
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+.feature-info p {
+  color: var(--text-muted);
+  margin-bottom: 16px;
+}
+
+.check-list {
+  margin-bottom: 24px;
+}
+
+.check-list li {
+  font-size: 15px;
+  font-weight: bold;
+  color: var(--text-dark);
+  margin-bottom: 8px;
+}
+
+/* 5. Segmentos objetivo (HU03) */
+.cards-grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+/* 6. Formulario de contacto (HU04) */
+.contact-form {
+  max-width: 640px;
+  background-color: var(--bg-celeste);
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  padding: 28px;
+}
+
+.form-group {
+  margin-bottom: 18px;
+}
+
+.form-group label {
+  display: block;
+  font-size: 14px;
+  font-weight: bold;
+  margin-bottom: 6px;
+  color: var(--text-dark);
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 11px 12px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 15px;
+  color: var(--text-dark);
+  background-color: var(--bg-dominant);
+  border: 1px solid var(--border-color);
+  border-radius: 6px;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  outline: 2px solid var(--accent-blue);
+  border-color: var(--accent-blue);
+}
+
+/* 7. Footer */
+.site-footer {
+  background-color: #0F172A;
+  color: #FFFFFF;
+  padding: 48px 0 24px;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr;
+  gap: 28px;
+  padding-bottom: 32px;
+  border-bottom: 1px solid #334155;
+}
+
+.footer-logo {
+  display: inline-block;
+  color: var(--bg-celeste-deep);
+  margin-bottom: 10px;
+}
+
+.footer-brand p {
+  font-size: 14px;
+  color: #E2E8F0;
+  max-width: 340px;
+}
+
+.site-footer h3 {
+  font-size: 16px;
+  margin-bottom: 12px;
+  color: #FFFFFF;
+}
+
+.site-footer li {
+  margin-bottom: 8px;
+  font-size: 14px;
+  color: #E2E8F0;
+}
+
+.site-footer li a:hover {
+  color: var(--bg-celeste-deep);
+  text-decoration: underline;
+}
+
+.footer-bottom {
+  padding-top: 20px;
+  font-size: 13px;
+  color: #CBD5E1;
+}
+
+/* Responsive Tablet (<= 992px): 2 columnas */
+@media (max-width: 992px) {
+  .hero-grid,
+  .two-col-feature,
+  .cards-grid-4,
+  .cards-grid-3,
+  .footer-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .hero h1 {
+    font-size: 34px;
+  }
+}
+
+/* Responsive Móvil (<= 600px): 1 columna, menú debajo del logo, botones full-width */
+@media (max-width: 600px) {
+  .header-inner {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .main-nav {
+    width: 100%;
+    gap: 12px;
+  }
+
+  .btn-header {
+    width: 100%;
+  }
+
+  .hero {
+    padding: 36px 0;
+  }
+
+  .hero h1 {
+    font-size: 28px;
+  }
+
+  .hero-grid,
+  .two-col-feature,
+  .cards-grid-4,
+  .cards-grid-3,
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-actions .btn,
+  .feature-info .btn,
+  .btn-submit {
+    width: 100%;
+  }
+
+  .contact-form {
+    padding: 20px;
+  }
+}

@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VIAJA SUR | Transportes Andino Sur</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- 1. Header: navegación y acceso rápido -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#inicio" class="logo">VIAJA SUR</a>
+
+      <nav class="main-nav" aria-label="Navegación principal">
+        <a href="#inicio">Inicio</a>
+        <a href="#servicios">Servicios</a>
+        <a href="#rutas">Rutas</a>
+        <a href="#segmentos">Segmentos</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+
+      <a href="#contacto" class="btn btn-primary btn-header">Comprar pasaje</a>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- 2. Hero: jerarquía visual y propuesta directa -->
+    <section id="inicio" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <h1>Viaja seguro por el sur del país</h1>
+          <p class="hero-subtitle">
+            Boletos siempre visibles sin internet, avisos claros sin depender de altavoces y opciones para cada tipo de viajero.
+          </p>
+          <div class="hero-actions">
+            <a href="#segmentos" class="btn btn-primary">Ver funciones</a>
+            <a href="#contacto" class="btn btn-outline">Reservar ahora</a>
+          </div>
+        </div>
+
+        <aside class="hero-card" aria-label="Resumen de viaje">
+          <img src="assets/images/bus-hero.jpg" alt="Bus interprovincial de VIAJA SUR en ruta hacia el sur">
+          <div class="hero-card-body">
+            <h2>Salidas diarias al sur</h2>
+            <p>Arequipa · Cusco · Puno · Tacna</p>
+            <span class="badge">Modo sin conexión y alertas en ruta</span>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 3. Sección Servicios (HU01: 4 tarjetas con ícono, título y texto) -->
+    <section id="servicios" class="section">
+      <div class="container">
+        <h2 class="section-title">Servicios clave para tu viaje</h2>
+        <p class="section-subtitle">Arquitectura clara para ubicar boletos, paradas y alertas al instante.</p>
+
+        <div class="cards-grid-4">
+          <article class="card service-card">
+            <span class="card-icon" aria-hidden="true">📶</span>
+            <h3>Boletos sin internet</h3>
+            <p>Acceso offline permanente a tus boletos y próximas paradas sin depender de señal.</p>
+          </article>
+
+          <article class="card service-card">
+            <span class="card-icon" aria-hidden="true">🔔</span>
+            <h3>Alertas claras</h3>
+            <p>Avisos de llegada de bus, retrasos y descuentos en feriados sin perderte por el ruido.</p>
+          </article>
+
+          <article class="card service-card">
+            <span class="card-icon" aria-hidden="true">🛒</span>
+            <h3>Carrito de boletos</h3>
+            <p>Añade o elimina boletos, cambia de viaje, ajusta cantidades y aplica códigos de descuento.</p>
+          </article>
+
+          <article class="card service-card">
+            <span class="card-icon" aria-hidden="true">🧾</span>
+            <h3>Factura virtual</h3>
+            <p>Visualiza tu factura digital al instante para rendir gastos o gestionar devoluciones.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Sección Rutas y Paradas (HU02: imagen + lista con checks + botón) -->
+    <section id="rutas" class="section">
+      <div class="container">
+        <h2 class="section-title">Control de rutas y paradas</h2>
+
+        <div class="two-col-feature">
+          <div class="feature-media">
+            <img src="assets/images/ruta-sur.jpg" alt="Mapa y vista de ruta interprovincial con paradas">
+          </div>
+
+          <div class="feature-info">
+            <h3>Seguimiento simple en todo momento</h3>
+            <p>Pensado para quienes buscan claridad inmediata o poca complejidad en pantalla.</p>
+
+            <ul class="check-list">
+              <li>✓ Vista rápida e intuitiva de tus boletos activos</li>
+              <li>✓ Paradas anteriores y siguientes siempre ordenadas</li>
+              <li>✓ Avisos de llegada y retrasos visibles sin altavoces</li>
+              <li>✓ Ajuste de tamaño de texto para baja visión y equipaje</li>
+            </ul>
+
+            <a href="#contacto" class="btn btn-primary">Consultar horarios</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Sección Segmentos Objetivo (HU03: 3 perfiles con sus necesidades) -->
+    <section id="segmentos" class="section">
+      <div class="container">
+        <h2 class="section-title">Soluciones por tipo de pasajero</h2>
+        <p class="section-subtitle">Cada segmento encuentra lo que necesita con proximidad y consistencia.</p>
+
+        <div class="cards-grid-3">
+          <article class="card segment-card">
+            <span class="card-icon" aria-hidden="true">📱</span>
+            <h3>Pasajeros con experiencia digital</h3>
+            <p>Vista offline de boletos y paradas, alertas de llegada/retrasos/feriados y carrito con cambios y descuentos.</p>
+          </article>
+
+          <article class="card segment-card">
+            <span class="card-icon" aria-hidden="true">🧭</span>
+            <h3>Poca experiencia en tecnología</h3>
+            <p>Boleto siempre a la vista, lectura directa de paradas anteriores y siguientes, y diseño simple y consistente.</p>
+          </article>
+
+          <article class="card segment-card">
+            <span class="card-icon" aria-hidden="true">♿</span>
+            <h3>Discapacidad visual y comerciantes</h3>
+            <p>Ajuste para agrandar o achicar texto, detalle de capacidad de equipaje y factura virtual lista para rendir.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Formulario de Contacto (HU04) -->
+    <section id="contacto" class="section">
+      <div class="container">
+        <h2 class="section-title">Contacto, boletos y facturas</h2>
+        <p class="section-subtitle">Completa tus datos para consultas de viaje, capacidad de carga o facturación.</p>
+
+        <form class="contact-form" action="#" method="post">
+          <div class="form-group">
+            <label for="nombre">Nombre completo *</label>
+            <input type="text" id="nombre" name="nombre" required placeholder="Ej. Elena Quispe">
+          </div>
+
+          <div class="form-group">
+            <label for="correo">Correo electrónico *</label>
+            <input type="email" id="correo" name="correo" required placeholder="correo@ejemplo.com">
+          </div>
+
+          <div class="form-group">
+            <label for="tipo-usuario">Tipo de usuario *</label>
+            <select id="tipo-usuario" name="tipo-usuario" required>
+              <option value="">Selecciona una opción</option>
+              <option value="digital">Pasajero con experiencia en tecnología</option>
+              <option value="basico">Pasajero con poca experiencia en tecnología</option>
+              <option value="discapacidad-visual">Persona con discapacidad visual (texto ampliado)</option>
+              <option value="comerciante">Comerciante (equipaje / factura virtual)</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="mensaje">Mensaje *</label>
+            <textarea id="mensaje" name="mensaje" rows="4" required placeholder="Indica ruta, cantidad de boletos, equipaje o factura requerida..."></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-submit">Enviar solicitud</button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- 7. Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#inicio" class="logo footer-logo">VIAJA SUR</a>
+        <p>Transportes Andino Sur: viajes interprovinciales claros, accesibles y confiables.</p>
+      </div>
+
+      <div class="footer-links">
+        <h3>Enlaces rápidos</h3>
+        <ul>
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#servicios">Servicios</a></li>
+          <li><a href="#rutas">Rutas</a></li>
+          <li><a href="#segmentos">Segmentos</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-social">
+        <h3>Redes sociales</h3>
+        <ul>
+          <li><a href="#contacto">Facebook</a></li>
+          <li><a href="#contacto">Instagram</a></li>
+          <li><a href="#contacto">WhatsApp</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; 2026 VIAJA SUR - Transportes Andino Sur. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
